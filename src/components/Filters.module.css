@@ -1,0 +1,120 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+@media (min-width: 640px) {
+  .container {
+    flex-direction: row;
+    align-items: center; /* vertically center items */
+  }
+}
+
+.searchWrapper {
+  position: relative;
+  flex: 1 1 auto;
+  max-width: 300px; /* limit max width */
+  min-width: 0;
+}
+
+.searchIcon {
+  position: absolute;
+  left: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #9ca3af;
+  width: 1rem;
+  height: 1rem;
+  pointer-events: none;
+}
+
+.searchInput {
+  width: 100%;
+  padding-left: 2.5rem;
+  padding-right: 1rem;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  outline: none;
+  transition: box-shadow 0.2s, border-color 0.2s;
+  box-sizing: border-box;
+}
+
+.searchInput:focus {
+  border-color: #d97706;
+  box-shadow: 0 0 0 2px #fbbf24;
+}
+
+.buttons {
+  display: flex;
+  gap: 0.5rem;
+  flex-shrink: 0; /* prevent shrinking */
+  margin-left: 1rem; /* space between search and buttons */
+}
+
+/* Base button styles */
+.button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+  user-select: none;
+}
+
+/* Veg button active */
+.buttonVegActive {
+  background-color: #16a34a; /* green-600 */
+  color: white;
+  border-color: #16a34a;
+}
+
+.buttonVegActive:hover {
+  background-color: #15803d; /* green-700 */
+  border-color: #15803d;
+}
+
+/* Veg button inactive */
+.buttonVegInactive {
+  background-color: white;
+  color: #166534; /* green-800 */
+  border-color: #bbf7d0; /* green-300 */
+}
+
+.buttonVegInactive:hover {
+  background-color: #dcfce7; /* green-50 */
+  border-color: #bbf7d0;
+}
+
+/* Non-Veg button active */
+.buttonNonVegActive {
+  background-color: #dc2626; /* red-600 */
+  color: white;
+  border-color: #dc2626;
+}
+
+.buttonNonVegActive:hover {
+  background-color: #b91c1c; /* red-700 */
+  border-color: #b91c1c;
+}
+
+/* Non-Veg button inactive */
+.buttonNonVegInactive {
+  background-color: white;
+  color: #991b1b; /* red-800 */
+  border-color: #fecaca; /* red-300 */
+}
+
+.buttonNonVegInactive:hover {
+  background-color: #fee2e2; /* red-50 */
+  border-color: #fecaca;
+}
